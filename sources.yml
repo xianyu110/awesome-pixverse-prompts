@@ -1,0 +1,43 @@
+# Upstream sources for the PixVerse V7 / V6 prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: auto = universal structure detector
+
+- id: clhcn
+  repo: clh4h1rbugz1/pixverse-v6-prompts-cn
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: PixVerse V6 tested prompt recipes (CN)
+
+- id: yoxes
+  repo: yoxbfcxj/pixverse-v6-prompts-es
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: PixVerse V6 tested prompt recipes (ES)
+
+- id: gkdh
+  repo: gkdh0uepxud4b/pixverse-v6-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: PixVerse V6 prompt collection
+
+- id: gkdhgal
+  repo: gkdh0uepxud4b/pixverse-v6-prompt-gallery
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: PixVerse V6 prompt gallery
+
+- id: jkjpru
+  repo: jkjpjv6r/pixverse-v6-prompts-ru
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: PixVerse V6 tested prompt recipes (RU)

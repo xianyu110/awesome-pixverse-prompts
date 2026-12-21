@@ -1,0 +1,31 @@
+{
+ "added": 3,
+ "total": 15,
+ "sources": {
+  "clhcn": {
+   "status": "ok",
+   "parsed": 6,
+   "mode": "full"
+  },
+  "yoxes": {
+   "status": "ok",
+   "parsed": 6,
+   "mode": "full"
+  },
+  "gkdh": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  },
+  "gkdhgal": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  },
+  "jkjpru": {
+   "status": "ok",
+   "parsed": 6,
+   "mode": "full"
+  }
+ }
+}
