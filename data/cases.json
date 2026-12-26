@@ -1,635 +1,770 @@
 {
- "name": "awesome-pixverse-prompts",
- "model": "PixVerse V7 / V6",
- "updated_at": "2026-12-21",
- "count": 15,
- "sources": [
-  {
-   "id": "clhcn",
-   "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
-   "branch": "main",
-   "license": "MIT",
-   "mode": "full",
-   "parser": "auto",
-   "note": "PixVerse V6 tested prompt recipes (CN)"
-  },
-  {
-   "id": "yoxes",
-   "repo": "yoxbfcxj/pixverse-v6-prompts-es",
-   "branch": "main",
-   "license": "MIT",
-   "mode": "full",
-   "parser": "auto",
-   "note": "PixVerse V6 tested prompt recipes (ES)"
-  },
-  {
-   "id": "gkdh",
-   "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-   "branch": "main",
-   "license": "MIT",
-   "mode": "full",
-   "parser": "auto",
-   "note": "PixVerse V6 prompt collection"
-  },
-  {
-   "id": "gkdhgal",
-   "repo": "gkdh0uepxud4b/pixverse-v6-prompt-gallery",
-   "branch": "main",
-   "license": "MIT",
-   "mode": "full",
-   "parser": "auto",
-   "note": "PixVerse V6 prompt gallery"
-  },
-  {
-   "id": "jkjpru",
-   "repo": "jkjpjv6r/pixverse-v6-prompts-ru",
-   "branch": "main",
-   "license": "MIT",
-   "mode": "full",
-   "parser": "auto",
-   "note": "PixVerse V6 tested prompt recipes (RU)"
-  }
- ],
- "source_counts": {
-  "gkdh": {
-   "full": 9,
-   "link-only": 0
-  },
-  "clhcn": {
-   "full": 6,
-   "link-only": 0
-  }
- },
- "cases": [
-  {
-   "id": "03918635d9",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:09c144392515768f",
-    "t:b38a3f847fe0c0b8",
-    "t:ed98a8c84f0afc96"
-   ],
-   "mode": "full",
-   "prompt": "Editorial fashion portrait of a model in an oversized ivory wool coat, seamless light grey studio backdrop, crisp high key lighting, medium format detail, calm expression",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "05-fashion-editorial-studio",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": "3:4",
-   "category": "人像 / 角色",
-   "also_in": [
+  "name": "awesome-pixverse-prompts",
+  "model": "PixVerse V7 / V6",
+  "updated_at": "2026-12-21",
+  "count": 15,
+  "sources": [
     {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "066a76cc65",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:036e01344ac24280",
-    "t:040c338d3155b702",
-    "t:113199cfce048b56"
-   ],
-   "mode": "full",
-   "prompt": "Minimalist concrete villa on a cliff at dusk, warm interior light, infinity pool reflecting a violet sky, architectural photography, 24mm perspective, ultra sharp",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "04-architectural-dusk",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": "16:9",
-   "category": "其他案例",
-   "also_in": [
-    {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "0988b93125",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:f17111b13cd39706",
-    "t:936f00c4f22b39d9",
-    "t:ccb9982dd8dda526"
-   ],
-   "mode": "full",
-   "prompt": "Layered paper cut illustration of a mountain lake at sunrise, five depth layers, soft pastel palette, subtle drop shadows, art print composition, clean vector edges",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "06-illustration-layered-paper",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": "1:1",
-   "category": "其他案例",
-   "also_in": [
-    {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "3939c2d5a3",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:545ec616915d7945",
-    "t:9fb7181c52a55269",
-    "t:be5a357ee45ab206"
-   ],
-   "mode": "full",
-   "prompt": "Flat vector dashboard panel showing three gauge dials and abstract latency curves, muted blue and sand palette, generous white space, crisp geometric cards, no placeholder text",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "07-infographic-dashboard",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": "16:9",
-   "category": "海报 / 设计",
-   "also_in": [
-    {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "6072fd12dd",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:90fdab43cee16103",
-    "t:cef1b3755189b84d",
-    "t:ea575a9eee57123d",
-    "t:ec48b67c1fd88d31"
-   ],
-   "mode": "full",
-   "prompt": "README.md              gallery, prompt structure and FAQ\nPROMPTS.md             every recipe in one table\ndata/prompts.json      machine-readable recipes with per-unit cost\nexamples/run_recipes.py  batch runner (dry-run safe for CI)\ntools/check_links.py   attribution guard\nassets/                example renders via the APIMart image API (JPEG)",
-   "source": {
-    "id": "clhcn",
-    "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
-    "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/README.md",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "Repository map",
-   "title_zh": "Repository map",
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": null,
-   "category": "其他案例",
-   "also_in": [
-    {
-     "source": "jkjpru",
-     "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/README.md"
+      "id": "clhcn",
+      "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
+      "branch": "main",
+      "license": "MIT",
+      "mode": "full",
+      "parser": "auto",
+      "note": "PixVerse V6 tested prompt recipes (CN)"
     },
     {
-     "source": "yoxes",
-     "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/README.md"
-    }
-   ]
-  },
-  {
-   "id": "7896d15578",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:406e353e0e471f4f",
-    "t:423904e516b609fc",
-    "t:649a551f9082f9d9",
-    "t:7ecb001c334f29d9"
-   ],
-   "mode": "full",
-   "prompt": "Slow aerial flythrough of a concrete villa at dusk, camera pushes across the infinity pool toward warm interior light, 24mm, ultra sharp",
-   "source": {
-    "id": "clhcn",
-    "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
-    "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "04-architecture-flythrough",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": "5s",
-   "ratio": null,
-   "category": "运镜 / 动作",
-   "also_in": [
-    {
-     "source": "jkjpru",
-     "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/prompts.json"
+      "id": "yoxes",
+      "repo": "yoxbfcxj/pixverse-v6-prompts-es",
+      "branch": "main",
+      "license": "MIT",
+      "mode": "full",
+      "parser": "auto",
+      "note": "PixVerse V6 tested prompt recipes (ES)"
     },
     {
-     "source": "yoxes",
-     "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "877736730c",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:033377b2a917fc89",
-    "t:68eec98cf26d099e",
-    "t:78e408ba978524b9",
-    "t:86794d392cf4be76"
-   ],
-   "mode": "full",
-   "prompt": "curl --request POST --url https://api.apimart.ai/v1/videos/generations \\\n  --header \"Authorization: Bearer $APIMART_API_KEY\" --header 'Content-Type: application/json' \\\n  -d '{\"model\":\"pixverse-v6\",\"prompt\":\"<paste a prompt>\",\"duration\":5,\"resolution\":\"720P\",\"size\":\"16:9\"}'",
-   "source": {
-    "id": "clhcn",
-    "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
-    "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/README.md",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "Run a recipe yourself",
-   "title_zh": "Run a recipe yourself",
-   "original_url": "https://api.apimart.ai/v1/videos/generations",
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": null,
-   "category": "其他案例",
-   "also_in": [
-    {
-     "source": "jkjpru",
-     "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/README.md"
+      "id": "gkdh",
+      "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+      "branch": "main",
+      "license": "MIT",
+      "mode": "full",
+      "parser": "auto",
+      "note": "PixVerse V6 prompt collection"
     },
     {
-     "source": "yoxes",
-     "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/README.md"
-    }
-   ]
-  },
-  {
-   "id": "942936eb2d",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:ac3626542f0e98ac",
-    "t:33fed8e96c86e500",
-    "t:7f2b084bdf7f3cbd"
-   ],
-   "mode": "full",
-   "prompt": "import os, time, requests\n\nBASE = \"https://api.apimart.ai/v1\"\nHEADERS = {\"Authorization\": f\"Bearer {os.environ['APIMART_API_KEY']}\", \"Content-Type\": \"application/json\"}\n\ncreated = requests.post(f\"{BASE}/videos/generations\", headers=HEADERS, timeout=60, json={\n    \"model\": \"pixverse-v6\", \"prompt\": \"A bamboo forest at sunrise, slow push-in\",\n}).json()\ntask_id = created[\"data\"][\"id\"]\n\nwhile True:\n    task = requests.get(f\"{BASE}/tasks/{task_id}\", headers=HEADERS, timeout=60).json()[\"data\"]\n    if task[\"status\"] in (\"completed\", \"failed\"):\n        break\n    time.sleep(5)\nprint(task.get(\"cost\"), task[\"result\"][\"videos\"][0][\"url\"])",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/README.md",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "Quickstart",
-   "title_zh": "Quickstart",
-   "original_url": "https://api.apimart.ai/v1/videos/generations",
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": null,
-   "category": "其他案例",
-   "also_in": [
-    {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/README.md"
-    }
-   ]
-  },
-  {
-   "id": "9b9060fb3c",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:b18aeee97099af51",
-    "t:14a4eadd45fefa01",
-    "t:63bf610831d3e7e6",
-    "t:b85ecdf7e9eaff7b"
-   ],
-   "mode": "full",
-   "prompt": "Overhead view tilting down to 45° onto a steaming bowl of ramen, chopsticks lift the noodles, warm practical light, macro detail, appetising commercial grade",
-   "source": {
-    "id": "clhcn",
-    "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
-    "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "03-food-ad-steam",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": "5s",
-   "ratio": null,
-   "category": "广告 / 商业",
-   "also_in": [
-    {
-     "source": "jkjpru",
-     "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/prompts.json"
+      "id": "gkdhgal",
+      "repo": "gkdh0uepxud4b/pixverse-v6-prompt-gallery",
+      "branch": "main",
+      "license": "MIT",
+      "mode": "full",
+      "parser": "auto",
+      "note": "PixVerse V6 prompt gallery"
     },
     {
-     "source": "yoxes",
-     "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/prompts.json"
+      "id": "jkjpru",
+      "repo": "jkjpjv6r/pixverse-v6-prompts-ru",
+      "branch": "main",
+      "license": "MIT",
+      "mode": "full",
+      "parser": "auto",
+      "note": "PixVerse V6 tested prompt recipes (RU)"
     }
-   ]
-  },
-  {
-   "id": "ab8954fefa",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:3599581fe294b087",
-    "t:17c35c1c09ce0f9f",
-    "t:4ed1694e6a1a98ce"
-   ],
-   "mode": "full",
-   "prompt": "Rain soaked Kyoto alley at night, paper lantern reflections on wet stone, a lone figure with a transparent umbrella walking away, cinematic 35mm still, shallow depth of field, film grain",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "03-cinematic-street-rain",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": "16:9",
-   "category": "电影 / 剧情",
-   "also_in": [
-    {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+  ],
+  "source_counts": {
+    "gkdh": {
+      "full": 9,
+      "link-only": 0
+    },
+    "clhcn": {
+      "full": 6,
+      "link-only": 0
     }
-   ]
   },
-  {
-   "id": "b412314d1e",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:f22138b1b0df0e5e",
-    "t:681b6cff55bdde99",
-    "t:6ea0f12a60cfe417"
-   ],
-   "mode": "full",
-   "prompt": "Studio hero shot of a frosted glass perfume bottle on a wet black stone slab, single softbox from the left, faint mist, deep charcoal background, crisp label text, commercial product photography",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "01-product-hero-perfume",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": "1:1",
-   "category": "广告 / 商业",
-   "also_in": [
+  "cases": [
     {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "b9c541c37b",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:856232136f5e7867",
-    "t:d8cdce49525e2df2",
-    "t:e281d3485616353b"
-   ],
-   "mode": "full",
-   "prompt": "Overhead flat lay of a spicy miso ramen bowl with soft boiled egg, nori and scallions, dark ceramic table, chopsticks resting on the rim, natural window light, editorial food photography",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "02-food-overhead-ramen",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": "4:3",
-   "category": "其他案例",
-   "also_in": [
-    {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "bc2e6aec2f",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:be9984ab85df4fde",
-    "t:03e8d1a1e56a4ac6",
-    "t:ebcaabbe4f6f4435",
-    "t:ec5ad6d6b69fbd65"
-   ],
-   "mode": "full",
-   "prompt": "Rain soaked street at night, camera pushes in slowly past neon reflections, a lone figure with an umbrella walks away from camera, 35mm anamorphic, film grain",
-   "source": {
-    "id": "clhcn",
-    "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
-    "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "02-cinematic-rainy-street",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": "5s",
-   "ratio": null,
-   "category": "电影 / 剧情",
-   "also_in": [
-    {
-     "source": "jkjpru",
-     "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/prompts.json"
+      "id": "03918635d9",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:09c144392515768f",
+        "t:b38a3f847fe0c0b8",
+        "t:ed98a8c84f0afc96"
+      ],
+      "mode": "full",
+      "prompt": "Editorial fashion portrait of a model in an oversized ivory wool coat, seamless light grey studio backdrop, crisp high key lighting, medium format detail, calm expression",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "05-fashion-editorial-studio",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": "3:4",
+      "category": "人像 / 角色",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "05-fashion-editorial-studio",
+        "zh": "05-时尚编辑工作室",
+        "zh-Hant": "05-時尚編輯工作室",
+        "ja": "05-ファッションエディトリアルスタジオ",
+        "ko": "05-패션 에디토리얼 스튜디오",
+        "es": "05-estudio editorial de moda",
+        "fr": "05-studio éditorial de mode"
+      }
     },
     {
-     "source": "yoxes",
-     "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "bc99ae948f",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:e64d90510d49a70e",
-    "t:2afa31caca11e9ab",
-    "t:907baa88b9064bb7",
-    "t:c0966766f8a82b64"
-   ],
-   "mode": "full",
-   "prompt": "Slow 180° orbit around a matte ceramic mug on a dark stone plinth, steam rising, soft key light from camera left, shallow depth of field, product commercial",
-   "source": {
-    "id": "clhcn",
-    "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
-    "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "01-product-ad-ceramic-mug",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": "5s",
-   "ratio": null,
-   "category": "广告 / 商业",
-   "also_in": [
-    {
-     "source": "jkjpru",
-     "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/prompts.json"
+      "id": "066a76cc65",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:036e01344ac24280",
+        "t:040c338d3155b702",
+        "t:113199cfce048b56"
+      ],
+      "mode": "full",
+      "prompt": "Minimalist concrete villa on a cliff at dusk, warm interior light, infinity pool reflecting a violet sky, architectural photography, 24mm perspective, ultra sharp",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "04-architectural-dusk",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": "16:9",
+      "category": "其他案例",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "04-architectural-dusk",
+        "zh": "04-建筑黄昏",
+        "zh-Hant": "04-建築黃昏",
+        "ja": "04-建築の夕暮れ",
+        "ko": "04-건축 황혼",
+        "es": "04-arquitectura al anochecer",
+        "fr": "04-architecture au crépuscule"
+      }
     },
     {
-     "source": "yoxes",
-     "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/prompts.json"
-    }
-   ]
-  },
-  {
-   "id": "c588d34071",
-   "added_at": "2026-12-21",
-   "keys": [
-    "fp:577e4369627db091",
-    "t:269502e0c257d6c8",
-    "t:c7db9c3cef512869"
-   ],
-   "mode": "full",
-   "prompt": "Macro photograph of a dew covered dandelion seed head against deep black background, focus stacked detail, iridescent droplets, studio lighting",
-   "source": {
-    "id": "gkdh",
-    "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
-    "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
-    "license": "MIT"
-   },
-   "author": {
-    "name": null,
-    "url": null
-   },
-   "title": "08-macro-botanical-detail",
-   "title_zh": null,
-   "original_url": null,
-   "image": null,
-   "video_url": null,
-   "model": "PixVerse V7 / V6",
-   "duration": null,
-   "ratio": "3:2",
-   "category": "其他案例",
-   "also_in": [
+      "id": "0988b93125",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:f17111b13cd39706",
+        "t:936f00c4f22b39d9",
+        "t:ccb9982dd8dda526"
+      ],
+      "mode": "full",
+      "prompt": "Layered paper cut illustration of a mountain lake at sunrise, five depth layers, soft pastel palette, subtle drop shadows, art print composition, clean vector edges",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "06-illustration-layered-paper",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": "1:1",
+      "category": "其他案例",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "06-illustration-layered-paper",
+        "zh": "06-插画分层纸张",
+        "zh-Hant": "06-插畫分層紙張",
+        "ja": "06-イラスト層状紙",
+        "ko": "06-일러스트 레이어드 페이퍼",
+        "es": "06-ilustración en papel en capas",
+        "fr": "06-illustration papier superposé"
+      }
+    },
     {
-     "source": "gkdhgal",
-     "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+      "id": "3939c2d5a3",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:545ec616915d7945",
+        "t:9fb7181c52a55269",
+        "t:be5a357ee45ab206"
+      ],
+      "mode": "full",
+      "prompt": "Flat vector dashboard panel showing three gauge dials and abstract latency curves, muted blue and sand palette, generous white space, crisp geometric cards, no placeholder text",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "07-infographic-dashboard",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": "16:9",
+      "category": "海报 / 设计",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "07-infographic-dashboard",
+        "zh": "07-信息图仪表盘",
+        "zh-Hant": "07-資訊圖儀表板",
+        "ja": "07-インフォグラフィックダッシュボード",
+        "ko": "07-인포그래픽 대시보드",
+        "es": "07-panel infográfico",
+        "fr": "07-tableau de bord infographique"
+      }
+    },
+    {
+      "id": "6072fd12dd",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:90fdab43cee16103",
+        "t:cef1b3755189b84d",
+        "t:ea575a9eee57123d",
+        "t:ec48b67c1fd88d31"
+      ],
+      "mode": "full",
+      "prompt": "README.md              gallery, prompt structure and FAQ\nPROMPTS.md             every recipe in one table\ndata/prompts.json      machine-readable recipes with per-unit cost\nexamples/run_recipes.py  batch runner (dry-run safe for CI)\ntools/check_links.py   attribution guard\nassets/                example renders via the APIMart image API (JPEG)",
+      "source": {
+        "id": "clhcn",
+        "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
+        "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/README.md",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "Repository map",
+      "title_zh": "Repository map",
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": null,
+      "category": "其他案例",
+      "also_in": [
+        {
+          "source": "jkjpru",
+          "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/README.md"
+        },
+        {
+          "source": "yoxes",
+          "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/README.md"
+        }
+      ],
+      "title_i18n": {
+        "en": "Repository map",
+        "zh": "仓库地图",
+        "zh-Hant": "倉庫地圖",
+        "ja": "リポジトリマップ",
+        "ko": "저장소 지도",
+        "es": "Mapa del repositorio",
+        "fr": "Carte du dépôt"
+      }
+    },
+    {
+      "id": "7896d15578",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:406e353e0e471f4f",
+        "t:423904e516b609fc",
+        "t:649a551f9082f9d9",
+        "t:7ecb001c334f29d9"
+      ],
+      "mode": "full",
+      "prompt": "Slow aerial flythrough of a concrete villa at dusk, camera pushes across the infinity pool toward warm interior light, 24mm, ultra sharp",
+      "source": {
+        "id": "clhcn",
+        "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
+        "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "04-architecture-flythrough",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": "5s",
+      "ratio": null,
+      "category": "运镜 / 动作",
+      "also_in": [
+        {
+          "source": "jkjpru",
+          "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/prompts.json"
+        },
+        {
+          "source": "yoxes",
+          "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "04-architecture-flythrough",
+        "zh": "04-建筑飞越",
+        "zh-Hant": "04-建築飛越",
+        "ja": "04-architecture-flythrough",
+        "ko": "04-architecture-flythrough",
+        "es": "04-recorrido-arquitectónico",
+        "fr": "04-architecture-flythrough"
+      }
+    },
+    {
+      "id": "877736730c",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:033377b2a917fc89",
+        "t:68eec98cf26d099e",
+        "t:78e408ba978524b9",
+        "t:86794d392cf4be76"
+      ],
+      "mode": "full",
+      "prompt": "curl --request POST --url https://api.apimart.ai/v1/videos/generations \\\n  --header \"Authorization: Bearer $APIMART_API_KEY\" --header 'Content-Type: application/json' \\\n  -d '{\"model\":\"pixverse-v6\",\"prompt\":\"<paste a prompt>\",\"duration\":5,\"resolution\":\"720P\",\"size\":\"16:9\"}'",
+      "source": {
+        "id": "clhcn",
+        "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
+        "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/README.md",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "Run a recipe yourself",
+      "title_zh": "Run a recipe yourself",
+      "original_url": "https://api.apimart.ai/v1/videos/generations",
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": null,
+      "category": "其他案例",
+      "also_in": [
+        {
+          "source": "jkjpru",
+          "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/README.md"
+        },
+        {
+          "source": "yoxes",
+          "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/README.md"
+        }
+      ],
+      "title_i18n": {
+        "en": "Run a recipe yourself",
+        "zh": "自己运行一个示例",
+        "zh-Hant": "自己運行一個示例",
+        "ja": "レシピを自分で実行する",
+        "ko": "직접 레시피 실행하기",
+        "es": "Ejecuta una receta tú mismo",
+        "fr": "Exécutez une recette vous-même"
+      }
+    },
+    {
+      "id": "942936eb2d",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:ac3626542f0e98ac",
+        "t:33fed8e96c86e500",
+        "t:7f2b084bdf7f3cbd"
+      ],
+      "mode": "full",
+      "prompt": "import os, time, requests\n\nBASE = \"https://api.apimart.ai/v1\"\nHEADERS = {\"Authorization\": f\"Bearer {os.environ['APIMART_API_KEY']}\", \"Content-Type\": \"application/json\"}\n\ncreated = requests.post(f\"{BASE}/videos/generations\", headers=HEADERS, timeout=60, json={\n    \"model\": \"pixverse-v6\", \"prompt\": \"A bamboo forest at sunrise, slow push-in\",\n}).json()\ntask_id = created[\"data\"][\"id\"]\n\nwhile True:\n    task = requests.get(f\"{BASE}/tasks/{task_id}\", headers=HEADERS, timeout=60).json()[\"data\"]\n    if task[\"status\"] in (\"completed\", \"failed\"):\n        break\n    time.sleep(5)\nprint(task.get(\"cost\"), task[\"result\"][\"videos\"][0][\"url\"])",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/README.md",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "Quickstart",
+      "title_zh": "Quickstart",
+      "original_url": "https://api.apimart.ai/v1/videos/generations",
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": null,
+      "category": "其他案例",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/README.md"
+        }
+      ],
+      "title_i18n": {
+        "en": "Quickstart",
+        "zh": "快速开始",
+        "zh-Hant": "快速開始",
+        "ja": "クイックスタート",
+        "ko": "빠른 시작",
+        "es": "Inicio rápido",
+        "fr": "Démarrage rapide"
+      }
+    },
+    {
+      "id": "9b9060fb3c",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:b18aeee97099af51",
+        "t:14a4eadd45fefa01",
+        "t:63bf610831d3e7e6",
+        "t:b85ecdf7e9eaff7b"
+      ],
+      "mode": "full",
+      "prompt": "Overhead view tilting down to 45° onto a steaming bowl of ramen, chopsticks lift the noodles, warm practical light, macro detail, appetising commercial grade",
+      "source": {
+        "id": "clhcn",
+        "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
+        "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "03-food-ad-steam",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": "5s",
+      "ratio": null,
+      "category": "广告 / 商业",
+      "also_in": [
+        {
+          "source": "jkjpru",
+          "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/prompts.json"
+        },
+        {
+          "source": "yoxes",
+          "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "03-food-ad-steam",
+        "zh": "03-食品广告蒸汽",
+        "zh-Hant": "03-食品廣告蒸氣",
+        "ja": "03-food-ad-steam",
+        "ko": "03-food-ad-steam",
+        "es": "03-anuncio-comida-vapor",
+        "fr": "03-publicité-alimentaire-vapeur"
+      }
+    },
+    {
+      "id": "ab8954fefa",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:3599581fe294b087",
+        "t:17c35c1c09ce0f9f",
+        "t:4ed1694e6a1a98ce"
+      ],
+      "mode": "full",
+      "prompt": "Rain soaked Kyoto alley at night, paper lantern reflections on wet stone, a lone figure with a transparent umbrella walking away, cinematic 35mm still, shallow depth of field, film grain",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "03-cinematic-street-rain",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": "16:9",
+      "category": "电影 / 剧情",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "03-cinematic-street-rain",
+        "zh": "03-电影感街头雨景",
+        "zh-Hant": "03-電影感街頭雨景",
+        "ja": "03-シネマティック街の雨",
+        "ko": "03-시네마틱 거리 비",
+        "es": "03-calle lluviosa cinematográfica",
+        "fr": "03-rue pluvieuse cinématographique"
+      }
+    },
+    {
+      "id": "b412314d1e",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:f22138b1b0df0e5e",
+        "t:681b6cff55bdde99",
+        "t:6ea0f12a60cfe417"
+      ],
+      "mode": "full",
+      "prompt": "Studio hero shot of a frosted glass perfume bottle on a wet black stone slab, single softbox from the left, faint mist, deep charcoal background, crisp label text, commercial product photography",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "01-product-hero-perfume",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": "1:1",
+      "category": "广告 / 商业",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "01-product-hero-perfume",
+        "zh": "01-产品主角香水",
+        "zh-Hant": "01-產品主角香水",
+        "ja": "01-製品ヒーロー香水",
+        "ko": "01-제품 히어로 향수",
+        "es": "01-producto principal perfume",
+        "fr": "01-héros produit parfum"
+      }
+    },
+    {
+      "id": "b9c541c37b",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:856232136f5e7867",
+        "t:d8cdce49525e2df2",
+        "t:e281d3485616353b"
+      ],
+      "mode": "full",
+      "prompt": "Overhead flat lay of a spicy miso ramen bowl with soft boiled egg, nori and scallions, dark ceramic table, chopsticks resting on the rim, natural window light, editorial food photography",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "02-food-overhead-ramen",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": "4:3",
+      "category": "其他案例",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "02-food-overhead-ramen",
+        "zh": "02-食物俯视拉面",
+        "zh-Hant": "02-食物俯視拉麵",
+        "ja": "02-食品俯瞰ラーメン",
+        "ko": "02-음식 오버헤드 라멘",
+        "es": "02-comida vista superior ramen",
+        "fr": "02-nourriture vue de dessus ramen"
+      }
+    },
+    {
+      "id": "bc2e6aec2f",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:be9984ab85df4fde",
+        "t:03e8d1a1e56a4ac6",
+        "t:ebcaabbe4f6f4435",
+        "t:ec5ad6d6b69fbd65"
+      ],
+      "mode": "full",
+      "prompt": "Rain soaked street at night, camera pushes in slowly past neon reflections, a lone figure with an umbrella walks away from camera, 35mm anamorphic, film grain",
+      "source": {
+        "id": "clhcn",
+        "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
+        "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "02-cinematic-rainy-street",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": "5s",
+      "ratio": null,
+      "category": "电影 / 剧情",
+      "also_in": [
+        {
+          "source": "jkjpru",
+          "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/prompts.json"
+        },
+        {
+          "source": "yoxes",
+          "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "02-cinematic-rainy-street",
+        "zh": "02-电影感雨街",
+        "zh-Hant": "02-電影感雨街",
+        "ja": "02-シネマティック雨の街",
+        "ko": "02-시네마틱 비 오는 거리",
+        "es": "02-calle lluviosa cinematográfica",
+        "fr": "02-rue pluvieuse cinématographique"
+      }
+    },
+    {
+      "id": "bc99ae948f",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:e64d90510d49a70e",
+        "t:2afa31caca11e9ab",
+        "t:907baa88b9064bb7",
+        "t:c0966766f8a82b64"
+      ],
+      "mode": "full",
+      "prompt": "Slow 180° orbit around a matte ceramic mug on a dark stone plinth, steam rising, soft key light from camera left, shallow depth of field, product commercial",
+      "source": {
+        "id": "clhcn",
+        "repo": "clh4h1rbugz1/pixverse-v6-prompts-cn",
+        "url": "https://github.com/clh4h1rbugz1/pixverse-v6-prompts-cn/blob/main/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "01-product-ad-ceramic-mug",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": "5s",
+      "ratio": null,
+      "category": "广告 / 商业",
+      "also_in": [
+        {
+          "source": "jkjpru",
+          "url": "https://github.com/jkjpjv6r/pixverse-v6-prompts-ru/blob/main/prompts.json"
+        },
+        {
+          "source": "yoxes",
+          "url": "https://github.com/yoxbfcxj/pixverse-v6-prompts-es/blob/main/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "01-product-ad-ceramic-mug",
+        "zh": "01-产品广告陶瓷杯",
+        "zh-Hant": "01-產品廣告陶瓷杯",
+        "ja": "01-製品広告セラミックマグ",
+        "ko": "01-제품 광고 세라믹 머그",
+        "es": "01-anuncio de producto taza de cerámica",
+        "fr": "01-publicité produit tasse en céramique"
+      }
+    },
+    {
+      "id": "c588d34071",
+      "added_at": "2026-12-21",
+      "keys": [
+        "fp:577e4369627db091",
+        "t:269502e0c257d6c8",
+        "t:c7db9c3cef512869"
+      ],
+      "mode": "full",
+      "prompt": "Macro photograph of a dew covered dandelion seed head against deep black background, focus stacked detail, iridescent droplets, studio lighting",
+      "source": {
+        "id": "gkdh",
+        "repo": "gkdh0uepxud4b/pixverse-v6-prompts",
+        "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompts/blob/main/data/prompts.json",
+        "license": "MIT"
+      },
+      "author": {
+        "name": null,
+        "url": null
+      },
+      "title": "08-macro-botanical-detail",
+      "title_zh": null,
+      "original_url": null,
+      "image": null,
+      "video_url": null,
+      "model": "PixVerse V7 / V6",
+      "duration": null,
+      "ratio": "3:2",
+      "category": "其他案例",
+      "also_in": [
+        {
+          "source": "gkdhgal",
+          "url": "https://github.com/gkdh0uepxud4b/pixverse-v6-prompt-gallery/blob/main/data/prompts.json"
+        }
+      ],
+      "title_i18n": {
+        "en": "08-macro-botanical-detail",
+        "zh": "08-微距植物细节",
+        "zh-Hant": "08-微距植物細節",
+        "ja": "08-マクロ植物ディテール",
+        "ko": "08-매크로 식물 세부사항",
+        "es": "08-detalle botánico macro",
+        "fr": "08-détail botanique macro"
+      }
     }
-   ]
-  }
- ]
+  ]
 }
